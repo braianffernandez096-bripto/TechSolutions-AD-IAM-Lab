@@ -193,7 +193,7 @@ La consulta trajo dos cuentas, pero al abrirlas **ninguna estaba bloqueada**: el
 
 Repitiendo el bloqueo y revisando antes de los 15 minutos, la pestaña **Cuenta** sí muestra el bloqueo activo:
 
-![Luciana bloqueada](Evidencias/aduc-t12-04-luciana-bloqueada.png)
+![Luciana bloqueada](Evidencias/aduc-t01-01-bloqueada.png)
 
 > `lockoutTime` se limpia recién en el próximo inicio de sesión correcto. **La consulta encuentra candidatas; el estado real se confirma en la pestaña Cuenta.** Como pidió el SOC, no se desbloquea ninguna cuenta sin confirmar antes con su titular.
 
@@ -306,7 +306,7 @@ $d=Get-ADUser -Filter "Name -eq 'Diego Pérez'"; Remove-ADGroupMember GG_RRHH -M
 
 2. **Restablecer contraseña** con cambio obligatorio (16+ caracteres para la cuenta con privilegios delegados).
 
-   ![Restablecer](Evidencias/aduc-t26-02-restablecer.png)
+   ![Restablecer](Evidencias/aduc-t01-02-restablecer.png)
    ![Contraseña cambiada](Evidencias/aduc-t26-02b-contrasena-cambiada.png)
    ![Restablecer dvera](Evidencias/aduc-t26-02c-restablecer-dvera.png)
    ![Contraseña dvera](Evidencias/aduc-t26-02d-contrasena-dvera.png)
