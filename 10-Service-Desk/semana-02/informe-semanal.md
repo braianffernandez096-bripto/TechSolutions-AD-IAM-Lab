@@ -44,7 +44,7 @@
 
 | Ticket | Prioridad | Excedido | Causa |
 |---|---|---|---|
-| TSD-27 | High | 16 min | Lote de 5 tickets del día 6: se mandó el acuse a TSD-28 y TSD-30, pero no a TSD-27. La primera respuesta pública salió junto con la resolución |
+| TSD-27 | High | 16 min | Lote de 5 tickets del día 6: se mandó el acuse a TSD-28, TSD-29 y TSD-30, pero no a TSD-27. La primera respuesta pública salió junto con la resolución |
 | TSD-42 | Highest | 42 min | El acuse de las 18:59 no detuvo el reloj de Jira (no salió como respuesta al cliente). La respuesta pública llegó a las 19:42, después de pausar el ticket para triar alertas reales de Wazuh |
 
 *No se miden los tickets internos (TSD-31, 41, 46). En TSD-28 y TSD-35 Jira no registró el SLA de primera respuesta, igual que en 4 tickets de la semana 1.*
