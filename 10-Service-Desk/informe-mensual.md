@@ -76,8 +76,8 @@
 | Cuentas administrativas nominales; privilegios fuera de las cuentas diarias | TSD-67 |
 | Delegación por OU para IAM (en lugar de Admins. del dominio) | TSD-70 |
 | Lectura de registros con grupo integrado (en lugar de Admins. del dominio) | TSD-77 |
-| Protección contra eliminación: 28 OU y 89 cuentas de usuario | TSD-50, 79 |
-| Accesos temporales registrados en la cuenta (ticket + fecha de fin) | TSD-57, 60, 76, 77 |
+| Protección contra eliminación en las 89 cuentas de usuario habilitadas (las 28 OU ya estaban protegidas desde su creación, verificado en el TSD-50) | TSD-79 |
+| Accesos temporales y licencias registrados en la cuenta (ticket + fecha de fin) | TSD-55, 76, 77 |
 | Verificación de identidad por un canal propio para resets y accesos remotos | TSD-30, 54, 75 |
 | Uso de LAPS para la administración local, con rotación después de cada uso | TSD-34, 56 |
 | Guía de resolución manual en ADUC (23 tickets) | Semanas 1–2 |
