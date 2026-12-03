@@ -80,7 +80,7 @@ El entorno representa una infraestructura empresarial simplificada basada en Win
 | [`07-Casos-IAM`](07-Casos-IAM/) | 7 casos reales resueltos: Joiner, Mover, Leaver, Reset Password, Unlock Account, Disable/Delete User, Delegación de permisos |
 | [`08-PowerShell`](08-PowerShell/) | Scripts de automatización (alta masiva, reporte de bajas) |
 | [`09-Documentacion`](09-Documentacion/) | Arquitectura y decisiones de diseño |
-| [`10-Service-Desk`](10-Service-Desk/) | Simulación de Help Desk L1 en Jira Service Management: 45 tickets en 10 días, SLA, escalamientos al SOC/IAM, un incidente de seguridad detectado desde un bloqueo de cuenta y guía de resolución manual en la interfaz de AD |
+| [`10-Service-Desk`](10-Service-Desk/) | Simulación de Help Desk L1 en Jira Service Management: 80 tickets en 20 días (un mes), SLA de primera respuesta de 70 % a 100 %, escalamientos al SOC/IAM, incidentes de seguridad detectados desde tickets comunes, informe mensual y guía de resolución manual en la interfaz de AD |
 | [`11-Hardening-PingCastle`](11-Hardening-PingCastle/) | Auditoría con PingCastle 4.1.2.0 y 9 iteraciones de hardening: score 70 → 5 |
 | [`12-Ataque-y-Deteccion`](12-Ataque-y-Deteccion/) | 5 escenarios validados desde Kali: detección (Event ID / Sysmon), defensa y re-test, mapeados a MITRE ATT&CK |
 | [`13-Wazuh-SIEM`](13-Wazuh-SIEM/) | SIEM con Wazuh: agentes en DC01 y Win10, 9 reglas propias (7 de detección + 2 de afinado) validadas repitiendo los ataques reales, triaje de falsos positivos y notas operativas |
@@ -107,7 +107,7 @@ El entorno representa una infraestructura empresarial simplificada basada en Win
 - Hardening con PingCastle (carpeta `11`): **completo**, con pendientes documentados en [`pendientes.md`](11-Hardening-PingCastle/pendientes.md).
 - Escenarios de ataque y detección (carpeta `12`): **completo** (5 escenarios).
 - SIEM con Wazuh (carpeta `13`): **completo** (9 reglas validadas), con pendientes listados en su [README](13-Wazuh-SIEM/README.md#-pendientes).
-- Service Desk con Jira (carpeta `10`): **semana 1 completa** (25 tickets, SLA de resolución 100 %).
+- Service Desk con Jira (carpeta `10`): **completo** (4 semanas, 80 tickets, SLA de resolución 100 %), con pendientes en el [informe del mes](10-Service-Desk/informe-mensual.md#6-pendientes-para-el-mes-que-viene).
 - Próximas fases: Microsoft 365 / Entra ID híbrido y re-auditoría final con PingCastle 4.1.2.0.
 
 > ⚠️ Laboratorio aislado con fines educativos. Los usuarios y configuraciones débiles que aparecen en la documentación se crearon a propósito en el laboratorio y ya fueron remediados.
